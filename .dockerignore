@@ -1,0 +1,26 @@
+# Node dependencies
+node_modules
+npm-debug.log
+yarn-error.log
+
+# Git files
+.git
+.gitignore
+
+# Environment files
+.env
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode
+.idea
+
+# Logs
+*.log
+
+# Data files (not needed inside images)
+data/
+
+# Documentation
+README.md
